@@ -33,7 +33,7 @@ It is a public coordination space owned by no one and open to all.
 ## 🧾 Core Documents
 
 - [📘 Founder Manifesto](https://github.com/GPARKPRO/GlobalPark-DAO/blob/main/docs/Founder_Manifesto.pdf)  
-- [📘 WhitePaper v2](https://github.com/GPARKPRO/GlobalPark-DAO/blob/main/docs/White_Paper.pdf)  
+- [📘 WhitePaper](https://github.com/GPARKPRO/GlobalPark-DAO/blob/main/docs/White_Paper.pdf)  
 - [📘 Constitution DAO](https://github.com/GPARKPRO/GlobalPark-DAO/blob/main/docs/Constitution_DAO.pdf)  
 - [📘 Extended Tokenomics & Strategy](https://github.com/GPARKPRO/GlobalPark-DAO/blob/main/docs/Extended_Tokenomics&Strategic_Model.pdf)
 
